@@ -1,0 +1,28 @@
+# GUI Framework
+PyQt6>=6.5.0
+PyQt6-Qt6>=6.5.0
+
+# OCR - PaddleOCR (local, no cloud API)
+paddleocr>=2.7.0
+paddlepaddle>=2.5.0
+
+# Document Processing
+python-docx>=0.8.11
+PyPDF2>=3.0.0
+openpyxl>=3.1.0
+
+# Image Processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# QR Code
+qrcode>=7.4.0
+
+# Utilities
+python-dateutil>=2.8.0
+tqdm>=4.65.0
+requests>=2.31.0
+
+# For better table extraction from images
+pdf2image>=1.16.0
